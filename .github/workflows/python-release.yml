@@ -115,7 +115,7 @@ jobs:
       # slug) exited 0 and the step went green, so a docs trigger that had stopped working was
       # invisible.  It now fails loudly -- an ::error:: annotation on the run -- but with
       # continue-on-error, because callers' PyPI publish jobs `need` this job: a docs hiccup
-      # must not block a release.  With no RTD_SECRET at all (pidibble and ycleptic rely on an
+      # must not block a release.  With no RTD_SECRET at all (canvas-tools and ycleptic rely on an
       # RTD webhook instead), it warns and skips rather than POSTing an empty token.
       # The second POST builds the tag's own version page (e.g. /en/v3.34.2/); `stable` is
       # rebuilt by RTD itself when its version sync sees the new tag.
